@@ -4109,3 +4109,9 @@ p, .section-intro, .hero__sub, .cpm-slide__sub, .cpm-slide__cf, .proj-card__copy
   .header .nav__item--dropdown:has([aria-current="page"]) > .nav__link::after { transform: none; clip-path: inset(0); }
 }
 @media (min-width: 75.0625em) and (prefers-reduced-motion: reduce) { .header .nav__link::after { transition: none; } }
+
+/* decisione 155: scorrimento morbido con inerzia (js/scroll-morbido.js, libreria Lenis). Solo quando la libreria è attiva (classe .lenis
+   sull'html, mouse sul computer). La regola della libreria che spegne i clic sugli iframe non c'è: il modulo incorporato resta cliccabile. */
+html.lenis, html.lenis body { height: auto; }
+html.lenis { scroll-behavior: auto !important; }
+.lenis.lenis-stopped { overflow: clip; }
