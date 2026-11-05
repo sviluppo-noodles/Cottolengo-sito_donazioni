@@ -4131,3 +4131,8 @@ html.lenis { scroll-behavior: auto !important; }
    quindi la separazione è generosa e usa la scala di sezione (--s-sezione); dentro il blocco blu resta stretto. */
 .modi { padding-bottom: clamp(3rem, 5vw, 4.5rem); }
 .faq { padding-top: var(--s-sezione); }
+
+/* decisione 159: ancora più spazio attorno al bordo tra «Altri modi per esserci» e «Domande frequenti». La fascia bianca sotto il pannello
+   blu (prima 3–4,5 rem) è alzata a 4–7 rem, come lo spazio di sezione; sopra il titolo delle domande 4,5–8 rem. */
+.modi { padding-bottom: clamp(4rem, 7vw, 7rem); }
+.faq { padding-top: clamp(4.5rem, 8vw, 8rem); }

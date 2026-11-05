@@ -2130,3 +2130,8 @@ Tolti il filetto sopra (`.modi`) e sotto (`.faq`) e ridotto il respiro verticale
 ## 158 — Più spazio tra «Altri modi per esserci» e «Domande frequenti»
 
 Due blocchi distinti, quindi separazione generosa: sotto il pannello blu 3–4,5 rem, sopra il titolo delle domande `--s-sezione` (4–7 rem). Dentro il pannello il respiro resta stretto (decisione 156). Versione `?v=190`.
+
+
+## 159 — Ancora più spazio tra «Altri modi per esserci» e «Domande frequenti»
+
+Con la decisione 158 la fascia bianca sotto il pannello blu (3–4,5 rem) risultava troppo stretta rispetto allo spazio sopra il titolo delle domande. Ora sotto il pannello 4–7 rem (come `--s-sezione`), sopra il titolo 4,5–8 rem. Versione `?v=191`.
