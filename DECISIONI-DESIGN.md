@@ -2115,3 +2115,13 @@ Fulvio: la base delle voci deve coincidere con la base della scritta «Cottoleng
 - Link interni (#dona, #chi-aiuti…): scorrono in modo morbido con lo stesso scarto sotto il menu di prima (`scroll-padding-top` + `scroll-margin-top`, verificato: elemento a 182 px e 168 px come atteso), aggiornano l'indirizzo e spostano il focus.
 - Finestre `<dialog>` aperte: la pagina sotto non scorre. Non è stata inclusa la regola della libreria che spegne i clic sugli iframe (il modulo incorporato resta cliccabile).
 - Rischio da verificare con utenti reali: lo scorrimento «preso in carico» dal sito può sembrare lento o strano a chi è abituato alla rotellina nativa; se dà fastidio si abbassa `duration` (es. 0,9) o si toglie `scroll-morbido.js`.
+
+
+## 156 — «Altri modi per esserci» più vicina, senza filetti
+
+Tolti il filetto sopra (`.modi`) e sotto (`.faq`) e ridotto il respiro verticale intorno al blocco (`.modi` 1,5–2,5 rem, fine di `.who` e inizio di `.faq` 2–3 rem). Il pannello blu pieno e la fotografia separano già le sezioni. Versione `?v=188`.
+
+
+## 157 — Fondi alternati al posto dei filetti (scelta B)
+
+«Domande frequenti» e «Partner» su `#F4F7FA`, «Dove va la tua donazione» bianca in mezzo; tolto il filetto sopra `.where` e `.partners`. Il grigio-azzurro è molto chiaro: separa le sezioni ma sul monitor di alcune persone potrebbe quasi non vedersi (da verificare). Se serve, alternativa D: `#EAF2F7` solo su «Dove va». Il bianco forzato con `!important` va tolto nel riordino del CSS. Versione `?v=189`.

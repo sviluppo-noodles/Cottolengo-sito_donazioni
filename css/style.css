@@ -4115,3 +4115,14 @@ p, .section-intro, .hero__sub, .cpm-slide__sub, .cpm-slide__cf, .proj-card__copy
 html.lenis, html.lenis body { height: auto; }
 html.lenis { scroll-behavior: auto !important; }
 .lenis.lenis-stopped { overflow: clip; }
+
+/* decisione 156: «Altri modi per esserci» più vicina alle sezioni vicine. Via il filetto sopra (.modi) e sotto (.faq), e meno respiro verticale
+   intorno al blocco. Il filetto sopra/sotto serviva solo a separare bianco da bianco; qui il pannello blu pieno e la fotografia separano già. */
+.modi { border-top: 0; padding-block: clamp(1.5rem, 3vw, 2.5rem); }
+.who { padding-bottom: clamp(2rem, 3.5vw, 3rem); }
+.faq { border-top: 0; padding-top: clamp(2rem, 3.5vw, 3rem); }
+
+/* decisione 157: fondi alternati al posto dei filetti. «Domande frequenti» e «Partner» su grigio-azzurro chiaro, «Dove va la tua donazione»
+   bianca in mezzo. Il bianco delle sezioni è forzato con !important più sopra (decisione 3885), quindi qui serve lo stesso. */
+.faq, .partners { background: #F4F7FA !important; }
+.where, .partners { border-top: 0; }
