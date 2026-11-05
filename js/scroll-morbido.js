@@ -10,9 +10,10 @@
   if (ridotto.matches || !mouse.matches) return;
 
   var lenis = new Lenis({
-    duration: 1.0,                                                   /* durata della frenata: 1 s */
+    duration: 0.8,                                                   /* durata della frenata: 0,8 s */
     easing: function (t) { return 1 - Math.pow(1 - t, 4); },          /* parte pronta, frena piano, senza coda lunga */
     smoothWheel: true,
+    wheelMultiplier: 1.2,                                            /* ogni scatto di rotellina percorre il 20% in più */
     autoRaf: true,
     prevent: function (nodo) { return !!(nodo.closest && nodo.closest('dialog[open]')); }   /* finestre aperte: non si scorre la pagina sotto */
   });
