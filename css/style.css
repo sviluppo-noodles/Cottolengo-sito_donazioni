@@ -4126,3 +4126,8 @@ html.lenis { scroll-behavior: auto !important; }
    bianca in mezzo. Il bianco delle sezioni è forzato con !important più sopra (decisione 3885), quindi qui serve lo stesso. */
 .faq, .partners { background: #F4F7FA !important; }
 .where, .partners { border-top: 0; }
+
+/* decisione 158: più spazio tra «Altri modi per esserci» e «Domande frequenti». Sono due blocchi distinti (pannello blu / fondo chiaro),
+   quindi la separazione è generosa e usa la scala di sezione (--s-sezione); dentro il blocco blu resta stretto. */
+.modi { padding-bottom: clamp(3rem, 5vw, 4.5rem); }
+.faq { padding-top: var(--s-sezione); }

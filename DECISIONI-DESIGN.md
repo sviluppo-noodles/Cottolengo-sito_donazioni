@@ -2125,3 +2125,8 @@ Tolti il filetto sopra (`.modi`) e sotto (`.faq`) e ridotto il respiro verticale
 ## 157 — Fondi alternati al posto dei filetti (scelta B)
 
 «Domande frequenti» e «Partner» su `#F4F7FA`, «Dove va la tua donazione» bianca in mezzo; tolto il filetto sopra `.where` e `.partners`. Il grigio-azzurro è molto chiaro: separa le sezioni ma sul monitor di alcune persone potrebbe quasi non vedersi (da verificare). Se serve, alternativa D: `#EAF2F7` solo su «Dove va». Il bianco forzato con `!important` va tolto nel riordino del CSS. Versione `?v=189`.
+
+
+## 158 — Più spazio tra «Altri modi per esserci» e «Domande frequenti»
+
+Due blocchi distinti, quindi separazione generosa: sotto il pannello blu 3–4,5 rem, sopra il titolo delle domande `--s-sezione` (4–7 rem). Dentro il pannello il respiro resta stretto (decisione 156). Versione `?v=190`.
