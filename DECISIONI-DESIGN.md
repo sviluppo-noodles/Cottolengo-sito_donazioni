@@ -2192,3 +2192,14 @@ Richiesta di Fulvio: creare tre pagine interne di Missioni internazionali, sul m
 **Pagina madre.** Resta un solo riquadro «Dona per le missioni» generico; non si aggiunge un modulo con tre scelte per continente: lo spezzettamento è già nei pulsanti verso le pagine e un secondo percorso di pagamento sdoppia i dati nella misurazione. Da verificare con Cristina.
 
 **Verificatore.** Tolta la tolleranza `PAGINE_PREVISTE` (ora le pagine esistono). Versione `?v=200`.
+
+## 168 — Missioni internazionali: la scelta del continente sta nel riquadro Dona
+
+Non è confermato che Myosotis abbia un modulo generico «missioni»: un pulsante «Dona per le missioni» che apre la donazione libera avrebbe promesso una destinazione che non c'è. Scelta di Fulvio: la suddivisione per continente si fa già nel riquadro.
+
+- **Riquadro Dona** (a lato su computer, in alto su telefono): tre pulsanti, «Dona per l'Africa», «Dona per l'America Latina», «Dona per l'Asia», ognuno con il suo `data-modulo` (`missioni-africa`, `missioni-america-latina`, `missioni-asia`). Testo: «Scegli dove vuoi che arrivi il tuo dono». Servono quindi tre moduli Myosotis, non quattro; il modulo `missioni` non serve più.
+- **Pulsanti blu nel testo:** ora «Scopri l'Africa», «Scopri l'America Latina», «Scopri l'Asia», per non confonderli con i «Dona per…». Portano alle pagine dei continenti.
+- **Barra «Dona ora» su telefono:** porta alla pagina Dona (`dona.html`, stessa scheda), come in Raccolte solidali, perché con tre scelte non esiste un'unica donazione di riferimento.
+- **Nessun Dona in fondo al testo** (resta la scelta della decisione 162).
+- **Chi non ha preferenze** usa il «Dona ora» del menu (donazione libera).
+- Versione `?v=202`. Corretto anche un difetto già online dalla decisione 163: su telefono i tre pulsanti blu restavano in tre colonne (la regola a colonna singola era scavalcata); ora stanno uno sotto l'altro.

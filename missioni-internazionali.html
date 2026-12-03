@@ -25,7 +25,7 @@
   <meta name="theme-color" content="#0097D8">
   <link rel="preload" href="assets/fonts/helvetica-bold.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/helvetica-regular.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/style.css?v=200">
+  <link rel="stylesheet" href="css/style.css?v=202">
 </head>
 <body class="page-project-detail">
 
@@ -139,11 +139,11 @@
           <p class="chi-occhiello">Cosa fa il tuo dono</p>
           <h2>Dove arriva il tuo aiuto</h2>
           <p>Nelle missioni anche pochi euro fanno una grande differenza: un ciclo di cure, un anno di scuola, un tetto sicuro. Il tuo aiuto arriva dove serve, attraverso le comunità del Cottolengo presenti sul posto.</p>
-          <!-- Decisione 163: tre pulsanti verso le pagine dei continenti (da creare: missioni-africa, missioni-america-latina, missioni-asia) -->
+          <!-- Decisione 163: tre pulsanti verso le pagine dei continenti. Etichette «Scopri…» (decisione 168), per non confonderli con i «Dona per…» del riquadro. -->
           <ul class="continenti" aria-label="Scopri dove arrivano le donazioni">
-            <li><a class="continenti__azione" href="missioni-africa.html">Africa</a></li>
-            <li><a class="continenti__azione" href="missioni-america-latina.html">America Latina</a></li>
-            <li><a class="continenti__azione" href="missioni-asia.html">Asia</a></li>
+            <li><a class="continenti__azione" href="missioni-africa.html">Scopri l'Africa</a></li>
+            <li><a class="continenti__azione" href="missioni-america-latina.html">Scopri l'America Latina</a></li>
+            <li><a class="continenti__azione" href="missioni-asia.html">Scopri l'Asia</a></li>
           </ul>
         </div>
         <!-- Decisione 93: foto vere delle missioni fornite da Fulvio. Colore e contrasto uniformati
@@ -157,19 +157,28 @@
       </article>
 
       <div class="project-sidebar">
-        <!-- Solo pulsante (decisioni 43, 45 e 48): importo, frequenza e pagamento
-             si scelgono sulla pagina di Myosotis. Indirizzo generico finché
-             NP Solutions non indica una pagina dedicata alle missioni. -->
+        <!-- Tre pulsanti, uno per continente (decisione 168): ognuno apre il modulo Myosotis dedicato
+             (data-modulo). DA AGGIORNARE con gli indirizzi dei tre moduli quando NP Solutions li crea. -->
         <div class="dona-card project-donation dona-link" id="dona" aria-labelledby="dona-title">
           <div class="dona-card__head">
             <h2 id="dona-title">Dona per le missioni</h2>
           </div>
           <div class="dona-card__body">
-            <p class="dona-link__testo">Scegli quanto donare, una volta sola o ogni mese: bastano pochi minuti.</p>
-            <a class="btn btn--dona dona-link__btn" href="https://dona.cottolengo.org/" target="_blank" rel="noopener" data-modulo="missioni">
-              <svg class="icon-heart" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" fill="currentColor"/></svg>
-              Dona per le missioni<span class="sr-only"> (si apre in una nuova scheda)</span>
+            <p class="dona-link__testo">Scegli dove vuoi che arrivi il tuo dono: bastano pochi minuti.</p>
+            <div class="dona-scelte">
+            <a class="btn btn--dona dona-link__btn" href="https://dona.cottolengo.org/" target="_blank" rel="noopener" data-modulo="missioni-africa">
+              <svg class="icon-heart" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" fill="currentColor"/></svg>
+              Dona per l'Africa<span class="sr-only"> (si apre in una nuova scheda)</span>
             </a>
+            <a class="btn btn--dona dona-link__btn" href="https://dona.cottolengo.org/" target="_blank" rel="noopener" data-modulo="missioni-america-latina">
+              <svg class="icon-heart" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" fill="currentColor"/></svg>
+              Dona per l'America Latina<span class="sr-only"> (si apre in una nuova scheda)</span>
+            </a>
+            <a class="btn btn--dona dona-link__btn" href="https://dona.cottolengo.org/" target="_blank" rel="noopener" data-modulo="missioni-asia">
+              <svg class="icon-heart" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" fill="currentColor"/></svg>
+              Dona per l'Asia<span class="sr-only"> (si apre in una nuova scheda)</span>
+            </a>
+            </div>
             <p class="dona-sicura"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 10V7a5 5 0 0 1 10 0v3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><rect x="4" y="10" width="16" height="11" rx="2.5" fill="currentColor"/><circle cx="12" cy="15.5" r="1.6" fill="#fff"/></svg><span><strong>Donazione sicura.</strong> Completi il dono sulla pagina ufficiale del Cottolengo, <span class="nowrap">dona.cottolengo.org</span>.</span></p>
             <p class="dona-card__fiscal">Tutte le donazioni a Fondazione Cottolengo Solidale ETS possono usufruire dei vantaggi fiscali previsti dal Codice del Terzo Settore (D.Lgs.&nbsp;117/2017).</p>
           </div>
@@ -224,10 +233,10 @@
   </div>
 </footer>
 
-<aside class="sticky-dona" id="sticky-dona" aria-label="Donazione rapida"><a href="https://dona.cottolengo.org/" target="_blank" rel="noopener" data-modulo="missioni" data-posizione="barra" class="btn btn--dona"><svg class="icon-heart" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" fill="currentColor"/></svg>Dona ora<span class="sr-only"> (si apre in una nuova scheda)</span></a></aside>
+<aside class="sticky-dona" id="sticky-dona" aria-label="Donazione rapida"><a href="dona.html" class="btn btn--dona"><svg class="icon-heart" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" fill="currentColor"/></svg>Dona ora</a></aside>
 
-<script src="js/lenis.min.js?v=200"></script>
-<script src="js/scroll-morbido.js?v=200"></script>
-<script src="js/nav.js?v=200"></script>
+<script src="js/lenis.min.js?v=202"></script>
+<script src="js/scroll-morbido.js?v=202"></script>
+<script src="js/nav.js?v=202"></script>
 </body>
 </html>

@@ -4145,7 +4145,7 @@ html.lenis { scroll-behavior: auto !important; }
 }
 .continenti__azione:focus-visible { outline: 3px solid var(--blu-notte); outline-offset: var(--s-1); }
 @media (hover: hover) and (pointer: fine) { .project-article-content a.continenti__azione:hover { background: var(--blu-notte); } }
-@media (max-width: 40em) { .continenti { grid-template-columns: minmax(0, 1fr); } .continenti__azione { min-height: 3.75rem; } }
+@media (max-width: 40em) { .project-article-content .continenti { grid-template-columns: minmax(0, 1fr); } .continenti__azione { min-height: 3.75rem; } }
 
 /* decisione 165: nel menu sul computer il «Dona ora» è più piccolo (40 px di altezza, meno spazio ai lati, cuore 16 px)
    per fare posto alla voce «FAQ». Il testo resta a 16 px. Telefono e tablet non cambiano. */
@@ -4206,3 +4206,7 @@ html.lenis { scroll-behavior: auto !important; }
 /* Decisione 167: titoli dei progetti nelle pagine di continente, con più aria tra una voce e l'altra. */
 .project-article-content h3.progetto-voce { margin-top: var(--s-6); margin-bottom: var(--s-2); }
 .project-article-content h3.progetto-voce + p { margin-top: 0; }
+
+/* Decisione 168: Missioni internazionali, tre pulsanti Dona (uno per continente) nel riquadro. */
+.dona-scelte { display: grid; gap: var(--s-3); }
+.dona-scelte .dona-link__btn { width: 100%; }
