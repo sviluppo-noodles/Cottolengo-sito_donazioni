@@ -27,7 +27,7 @@
        ballare il testo quando arrivano (crossorigin è obbligatorio sui font) -->
   <link rel="preload" href="assets/fonts/helvetica-bold.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/helvetica-regular.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/style.css?v=197">
+  <link rel="stylesheet" href="css/style.css?v=200">
   <!-- Dati strutturati (schema.org): dicono a Google chi è l'ente e come contattarlo.
        Manca "url" finché il dominio definitivo non è deciso (decisione 54). -->
   <script type="application/ld+json">
@@ -531,17 +531,12 @@
       <p class="section-intro">Vogliamo che tu sappia sempre come viene usato il tuo aiuto. Ecco come vengono impiegati i fondi raccolti.<sup>*</sup></p>
     </header>
 
-    <div class="where__layout">
-      <!-- Decisione 119: tolta la pennellata decorativa. -->
-      <div class="donut" role="img" aria-label="Grafico a torta: 84% ai progetti di assistenza, 10% al funzionamento delle case, 6% alla raccolta fondi">
-        <!-- ciambella SVG: si disegna progressivamente quando la sezione entra in vista
-             (circonferenza r=145.5 → 914.2; i segmenti sono frazioni di essa via --len) -->
-        <svg class="donut__svg" viewBox="0 0 360 360" aria-hidden="true">
-          <circle class="donut__track" cx="180" cy="180" r="145.5"/>
-          <circle class="donut__seg donut__seg--1" cx="180" cy="180" r="145.5" style="--len: 767.9" transform="rotate(-90 180 180)"/>
-          <circle class="donut__seg donut__seg--2" cx="180" cy="180" r="145.5" style="--len: 91.4" transform="rotate(212.4 180 180)"/>
-          <circle class="donut__seg donut__seg--3" cx="180" cy="180" r="145.5" style="--len: 54.9" transform="rotate(248.4 180 180)"/>
-        </svg>
+    <div class="where__corpo">
+      <!-- Decisione 166: al posto della ciambella una barra orizzontale (84 / 10 / 6) con le tre voci in colonna. -->
+      <div class="where__barra" role="img" aria-label="Barra: 84% ai progetti di assistenza, 10% al funzionamento delle case, 6% alla raccolta fondi">
+        <span class="where__tratto where__tratto--1" style="flex-grow: 84"></span>
+        <span class="where__tratto where__tratto--2" style="flex-grow: 10"></span>
+        <span class="where__tratto where__tratto--3" style="flex-grow: 6"></span>
       </div>
 
       <ul class="where__legend">
@@ -575,16 +570,14 @@
 
 <!-- ============ LOGHI PARTNER (carosello a scorrimento infinito) ============ -->
 <section class="partners" aria-labelledby="partners-title">
-  <!-- Sostenitori: griglia ferma, divisa per tipo di ente (decisione 33).
+  <!-- Sostenitori: griglia ferma, una sola fila di loghi senza categorie (decisione 166; prima divisa per tipo di ente, decisione 33).
        Niente scorrimento: tutti i loghi leggibili e cliccabili insieme, nessun
        movimento da fermare (WCAG 2.2.2). Nessuna casella vuota: un nuovo logo si
        aggiunge nel suo gruppo quando arriva. In WordPress: campo ripetibile
        (logo, nome, link, gruppo). -->
   <div class="container">
     <h2 class="partners__title" id="partners-title">Con il sostegno e la collaborazione di</h2>
-    <div class="partners__gruppo partners__gruppo--istituzioni">
-      <h3 class="partners__etichetta" id="partners-gruppo-1">Istituzioni</h3>
-      <ul class="partners__griglia" role="list" aria-labelledby="partners-gruppo-1">
+    <ul class="partners__griglia" role="list" aria-labelledby="partners-title">
         <li class="partners__logo partners__logo--quadrato">
           <a class="partners__link" href="https://www.pariopportunita.gov.it/" target="_blank" rel="noopener noreferrer" aria-label="Presidenza del Consiglio dei Ministri – Dipartimento per le Pari Opportunità (si apre in una nuova scheda)">
             <img src="assets/img/partners/dipartimento-pari-opportunita.png?v=2" alt="Presidenza del Consiglio dei Ministri – Dipartimento per le Pari Opportunità" width="500" height="399" loading="lazy">
@@ -595,11 +588,6 @@
             <img src="assets/img/partners/conferenza-episcopale-italiana.jpg?v=2" alt="Conferenza Episcopale Italiana" width="600" height="346" loading="lazy">
           </a>
         </li>
-      </ul>
-    </div>
-    <div class="partners__gruppo partners__gruppo--fondazioni">
-      <h3 class="partners__etichetta" id="partners-gruppo-2">Fondazioni ed enti erogatori</h3>
-      <ul class="partners__griglia" role="list" aria-labelledby="partners-gruppo-2">
         <li class="partners__logo partners__logo--medio">
           <a class="partners__link" href="https://www.compagniadisanpaolo.it/it/" target="_blank" rel="noopener noreferrer" aria-label="Fondazione Compagnia di San Paolo (si apre in una nuova scheda)">
             <img src="assets/img/partners/compagnia-san-paolo.svg" alt="Fondazione Compagnia di San Paolo" width="3209" height="1350" loading="lazy">
@@ -630,11 +618,6 @@
             <img src="assets/img/partners/fondazione-davida.png?v=2" alt="Fondazione Davida" width="300" height="156" loading="lazy">
           </a>
         </li>
-      </ul>
-    </div>
-    <div class="partners__gruppo partners__gruppo--reti">
-      <h3 class="partners__etichetta" id="partners-gruppo-3">Reti e associazioni</h3>
-      <ul class="partners__griglia" role="list" aria-labelledby="partners-gruppo-3">
         <li class="partners__logo partners__logo--quadrato">
           <a class="partners__link" href="https://www.agendadelladisabilita.it/" target="_blank" rel="noopener noreferrer" aria-label="Agenda della Disabilità – Anche noi ci impegniamo (si apre in una nuova scheda)">
             <img src="assets/img/partners/agenda-della-disabilita.png?v=2" alt="Agenda della Disabilità – Anche noi ci impegniamo" width="200" height="200" loading="lazy">
@@ -650,8 +633,7 @@
             <img src="assets/img/partners/for-a-smile-onlus.jpg?v=2" alt="For a Smile – Ente Terzo Settore" width="440" height="129" loading="lazy">
           </a>
         </li>
-      </ul>
-    </div>
+    </ul>
   </div>
 </section>
 
@@ -711,9 +693,9 @@
   </a>
 </aside>
 
-<script src="js/main.js?v=197"></script>
-<script src="js/lenis.min.js?v=197"></script>
-<script src="js/scroll-morbido.js?v=197"></script>
-<script src="js/nav.js?v=197"></script>
+<script src="js/main.js?v=200"></script>
+<script src="js/lenis.min.js?v=200"></script>
+<script src="js/scroll-morbido.js?v=200"></script>
+<script src="js/nav.js?v=200"></script>
 </body>
 </html>

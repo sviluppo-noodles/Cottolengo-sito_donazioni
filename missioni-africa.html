@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- SITO DI PROVA: non deve comparire su Google (testi provvisori, segnaposti "00 €",
+       indirizzo non definitivo). TOGLIERE questa riga al lancio sul dominio definitivo. -->
+  <meta name="robots" content="noindex, nofollow">
+  <title>Missioni in Africa | Dona per Kenya e Tanzania – Cottolengo</title>
+  <meta name="description" content="Sostieni le missioni del Cottolengo in Kenya e Tanzania: cibo, scuola e cure per bambini e famiglie. Dona ora in modo semplice e sicuro.">
+  <!-- Condivisione social (Open Graph / Twitter Card): titolo e descrizione = <title> e meta description.
+       MANCANO di proposito canonical, og:url e og:image: richiedono URL assoluti e il dominio
+       definitivo non è ancora confermato (vedi SPECIFICHE-TECNICHE.md, "SEO tecnico"). -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:site_name" content="Donazioni Cottolengo">
+  <meta property="og:title" content="Missioni in Africa | Dona per Kenya e Tanzania – Cottolengo">
+  <meta property="og:description" content="Sostieni le missioni del Cottolengo in Kenya e Tanzania: cibo, scuola e cure per bambini e famiglie. Dona ora in modo semplice e sicuro.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Missioni in Africa | Dona per Kenya e Tanzania – Cottolengo">
+  <meta name="twitter:description" content="Sostieni le missioni del Cottolengo in Kenya e Tanzania: cibo, scuola e cure per bambini e famiglie. Dona ora in modo semplice e sicuro.">
+  <link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="assets/img/Logo-CUORE-PCDP-e1705392560644.png" sizes="150x133" type="image/png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <meta name="theme-color" content="#0097D8">
+  <link rel="preload" href="assets/fonts/helvetica-bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/helvetica-regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css?v=200">
+</head>
+<body class="page-project-detail">
+
+<a class="skip-link" href="#contenuto">Vai al contenuto</a>
+
+<header class="header" id="top">
+  <div class="container header__inner">
+    <a href="index.html" class="header__logo-link" aria-label="Donazioni Cottolengo — home">
+      <img src="assets/img/logo-bianco.png" width="370" height="87" alt="Cottolengo" class="header__logo">
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Navigazione principale">
+      <!-- MENU PRINCIPALE — struttura decisa il 13/10/2026 (vedi ARCHITETTURA-CONTENUTI.md):
+           segue le domande di chi arriva: chi siete, chi aiutate, come posso aiutare.
+           5×1000, Lasciti e Aziende hanno una voce propria e una pagina dedicata,
+           su richiesta del Cottolengo.
+           Contatti: nel footer e nella pagina Chi siamo. In WordPress: un menu
+           di 6 voci, due con pannello (voci con descrizione nel campo "descrizione"). -->
+      <ul class="nav__list">
+        <li><a href="chi-siamo.html" class="nav__link">Chi siamo</a></li>
+        <!-- Chi aiutiamo: le quattro aree (stessi titoli e descrizioni delle schede in home). Ogni voce porta alla pagina dell'area con il modulo di donazione. -->
+        <li class="nav__item--dropdown">
+          <button class="nav__link nav__dropdown-toggle" type="button" aria-expanded="false" aria-controls="menu-chi-aiutiamo">
+            Progetti
+            <svg class="nav__caret" width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 6l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="nav__mega" id="menu-chi-aiutiamo">
+            <div class="container nav__mega__inner">
+              <ul class="nav__mega__voci">
+                <li><a class="nav__mega__voce" href="cura.html"
+                       data-desc="Assistenza, cure mediche e vicinanza per anziani fragili e malati, ogni giorno.">Cura</a></li>
+                <li><a class="nav__mega__voce" href="accoglienza.html"
+                       data-desc="Una casa e una famiglia per persone con disabilità e per chi non ha più nessuno.">Accoglienza</a></li>
+                <li><a class="nav__mega__voce" href="educazione.html"
+                       data-desc="Scuola, sostegno a distanza e aiuto alle famiglie, perché ogni bambino possa crescere.">Educazione</a></li>
+                <li><a class="nav__mega__voce" href="missioni-internazionali.html" aria-current="page"
+                       data-desc="Cure, scuola e accoglienza nelle missioni del Cottolengo in Africa, America Latina e Asia.">Missioni internazionali</a></li>
+              </ul>
+              <div class="nav__mega__testo">
+                <p class="nav__mega__desc" aria-live="polite">Assistenza, cure mediche e vicinanza per anziani fragili e malati, ogni giorno.</p>
+              </div>
+            </div>
+          </div>
+        </li>
+        <!-- Come aiutarci: tutti i modi di aiutare tranne 5×1000 e Testamento solidale. ogni voce ha la sua pagina; Donazione libera porta al modulo della home. -->
+        <li class="nav__item--dropdown">
+          <button class="nav__link nav__dropdown-toggle" type="button" aria-expanded="false" aria-controls="menu-aiutarci">
+            Come aiutarci
+            <svg class="nav__caret" width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 6l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="nav__mega" id="menu-aiutarci">
+            <div class="container nav__mega__inner">
+              <ul class="nav__mega__voci">
+                <li><a class="nav__mega__voce" href="dona.html"
+                       data-desc="Scegli tu l'importo e se donare una volta sola oppure ogni mese.">Donazione libera</a></li>
+                <li><a class="nav__mega__voce" href="sostegno-a-distanza.html"
+                       data-desc="Accompagna la crescita di un bambino: scuola, cibo e cure, mese dopo mese.">Sostegno a distanza</a></li>
+                <li><a class="nav__mega__voce" href="dona-in-memoria.html"
+                       data-desc="Ricorda una persona cara con un gesto d'amore che continua a vivere.">Dona in memoria</a></li>
+                <li><a class="nav__mega__voce" href="dona-un-indumento.html"
+                       data-desc="Vestiti, intimo e una doccia calda per chi è in difficoltà: scopri come il Cottolengo aiuta anche così.">Dona vestiti e una doccia</a></li>
+                <li><a class="nav__mega__voce" href="crowdfunding.html"
+                       data-desc="Una festa o una sfida sportiva: apri la tua raccolta fondi per il Cottolengo.">Raccolte solidali</a></li>
+                <li><a class="nav__mega__voce" href="volontariato.html"
+                       data-desc="Dona il tuo tempo: al fianco degli ospiti, nelle attività e negli eventi della Piccola Casa.">Volontariato</a></li>
+              </ul>
+              <div class="nav__mega__testo">
+                <p class="nav__mega__desc" aria-live="polite">Scegli tu l'importo e se donare una volta sola oppure ogni mese.</p>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li><a href="cinque-per-mille.html" class="nav__link">5×1000</a></li>
+        <li><a href="testamento-solidale.html" class="nav__link">Testamento solidale</a></li>
+        <li><a href="aziende.html" class="nav__link">Aziende</a></li>
+        <li><a href="index.html#domande-frequenti" class="nav__link">FAQ</a></li>
+      </ul>
+    </nav>
+
+    <a href="dona.html" class="btn btn--header">
+      <svg class="icon-heart" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" fill="currentColor"/></svg>
+      Dona ora
+    </a>
+    <button class="header__burger" id="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Apri il menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- ============ MISSIONI INTERNAZIONALI ============
+     Area di "Chi aiutiamo": pagina con testo e modulo di donazione dedicato (causale = nome dell'area). Stessa struttura delle pagine di progetto.
+     TESTI E FOTO PROVVISORI, da validare con il Cottolengo. -->
+<main id="contenuto">
+  <section class="project-cover" aria-labelledby="project-title">
+    <picture><source type="image/webp" srcset="assets/img/pagine/missioni-cottolengo-bambini-suore-960.webp 960w, assets/img/pagine/missioni-cottolengo-bambini-suore-1482.webp 1482w" sizes="100vw"><img class="project-cover__image" src="assets/img/pagine/missioni-cottolengo-bambini-suore-1482.jpg" srcset="assets/img/pagine/missioni-cottolengo-bambini-suore-960.jpg 960w, assets/img/pagine/missioni-cottolengo-bambini-suore-1482.jpg 1482w" sizes="100vw" width="1482" height="1104" alt="Bambini di una missione del Cottolengo in Africa con tre suore, davanti alla scuola, fanno il pollice in su" style="object-position: 50% 32%; --fuoco: 50% 32%"></picture>
+    <div class="project-cover__shade" aria-hidden="true"></div>
+    <div class="container project-cover__inner">
+      <div class="project-cover__title">
+        <h1 id="project-title">Africa</h1>
+        <p>Cibo, scuola e cure per i bambini e le famiglie di Kenya e Tanzania.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="project-page" aria-label="Presentazione">
+    <div class="container project-page__grid">
+      <article class="project-copy">
+        <!-- Decisione 167: pagina di continente, stessa struttura di Missioni internazionali (perché → cosa).
+             Testi parafrasati dal vecchio sito; le cifre sottolineate col tratteggio sono da confermare con il Cottolengo.
+             Il dono va al continente, non al singolo progetto (decisione 67). -->
+        <div class="project-article-content">
+          <p class="chi-occhiello">Perché</p>
+          <h2>La Piccola Casa in Africa</h2>
+          <p>Le prime suore del Cottolengo arrivarono in <strong>Kenya nel 1903</strong>. Nel 1972 cinque Sorelle partirono per la missione di Tuuru, dove curavano i bambini colpiti dalla poliomielite. Dal 2001 la Piccola Casa è presente anche in <strong>Tanzania</strong>.</p>
+          <p>Oggi suore, fratelli e sacerdoti vivono accanto alla gente del posto, con assistenza sanitaria, scuola e vicinanza quotidiana.</p>
+          <p class="chi-occhiello">Cosa fa il tuo dono</p>
+          <h2>Dove arriva il tuo aiuto</h2>
+          <p>Il tuo dono sostiene le missioni in Africa e arriva dove il bisogno è più urgente. Ecco alcuni esempi di ciò che rende possibile.</p>
+          <h3 class="progetto-voce">Studio per i bambini di Tuuru</h3>
+          <p>A Tuuru, nel nord-est del Kenya, il centro accoglie bambini con disabilità o denutriti. Il progetto paga gli studi di circa <span class="da-confermare">70</span> ragazzi, dalla scuola primaria all'università.</p>
+          <h3 class="progetto-voce">Un pasto caldo a Tobora</h3>
+          <p>In Tanzania, a Tobora, un pasto al giorno per i bambini della scuola elementare e dell'orfanotrofio, per un intero anno scolastico.</p>
+          <h3 class="progetto-voce">Colazione e pranzo a Matemanga</h3>
+          <p>Nella scuola materna del villaggio, circa <span class="da-confermare">80</span> bambini dai 3 ai 6 anni ricevono ogni giorno colazione e pranzo, spesso l'unico cibo della giornata.</p>
+          <h3 class="progetto-voce">Una scuola per tutti a Sanze</h3>
+          <p>A Sanze, in Tanzania, nasce una scuola inclusiva dove bambini con e senza disabilità studiano insieme, con nuove aule, biblioteca e laboratori.</p>
+          <h3 class="progetto-voce">Lavoro e dignità a Chaaria</h3>
+          <p>Nella missione di Chaaria, in Kenya, persone con disabilità accolte in comunità fanno laboratori di creazione di rosari e collane.</p>
+          <h3 class="progetto-voce">Ausili per bambini con disabilità</h3>
+          <p>A Tuuru si producono sul posto scarpe ortopediche, stampelle e sedie speciali per i bambini in riabilitazione.</p>
+          <p><strong>Il tuo dono va alla missione in Africa, non a un singolo progetto: il Cottolengo lo destina ai bisogni più urgenti.</strong></p>
+          <p><a href="missioni-internazionali.html">Torna alle missioni internazionali</a></p>
+        </div>
+        <div class="dona-chiusura">
+          <a class="btn btn--dona dona-chiusura__btn" href="https://dona.cottolengo.org/" target="_blank" rel="noopener" data-modulo="missioni-africa" data-posizione="fondo">
+              <svg class="icon-heart" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" fill="currentColor"/></svg>
+              Dona per l'Africa<span class="sr-only"> (si apre in una nuova scheda)</span>
+            </a>
+          <p class="dona-sicura"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 10V7a5 5 0 0 1 10 0v3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><rect x="4" y="10" width="16" height="11" rx="2.5" fill="currentColor"/><circle cx="12" cy="15.5" r="1.6" fill="#fff"/></svg><span><strong>Donazione sicura.</strong> Completi il dono sulla pagina ufficiale del Cottolengo, <span class="nowrap">dona.cottolengo.org</span>.</span></p>
+        </div>
+      </article>
+
+      <div class="project-sidebar">
+        <!-- Solo pulsante (decisioni 43, 45 e 48). Modulo dedicato "missioni-africa" da richiedere a NP Solutions:
+             DA AGGIORNARE con l'indirizzo del modulo quando arriva (finora indirizzo generico). -->
+        <div class="dona-card project-donation dona-link" id="dona" aria-labelledby="dona-title">
+          <div class="dona-card__head">
+            <h2 id="dona-title">Dona per l'Africa</h2>
+          </div>
+          <div class="dona-card__body">
+            <p class="dona-link__testo">Scegli quanto donare, una volta sola o ogni mese: bastano pochi minuti.</p>
+            <a class="btn btn--dona dona-link__btn" href="https://dona.cottolengo.org/" target="_blank" rel="noopener" data-modulo="missioni-africa">
+              <svg class="icon-heart" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" fill="currentColor"/></svg>
+              Dona per l'Africa<span class="sr-only"> (si apre in una nuova scheda)</span>
+            </a>
+            <p class="dona-sicura"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 10V7a5 5 0 0 1 10 0v3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><rect x="4" y="10" width="16" height="11" rx="2.5" fill="currentColor"/><circle cx="12" cy="15.5" r="1.6" fill="#fff"/></svg><span><strong>Donazione sicura.</strong> Completi il dono sulla pagina ufficiale del Cottolengo, <span class="nowrap">dona.cottolengo.org</span>.</span></p>
+            <p class="dona-card__fiscal">Tutte le donazioni a Fondazione Cottolengo Solidale ETS possono usufruire dei vantaggi fiscali previsti dal Codice del Terzo Settore (D.Lgs.&nbsp;117/2017).</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer" id="contatti">
+  <div class="container footer__grid">
+    <div class="footer__col footer__brand">
+      <img src="assets/img/logo-bianco.png" width="370" height="87" alt="Cottolengo" class="footer__logo">
+      <p>Piccola Casa della Divina Provvidenza.<br>Accanto agli ultimi, dal 1828.</p>
+    </div>
+    <div class="footer__col">
+      <h3>Contatti</h3>
+      <address>
+        <ul class="footer__righe">
+          <li>Ufficio Progetti e Raccolta Fondi</li>
+          <li>Via Cottolengo, 14</li>
+          <li>10152 Torino</li>
+          <li><a href="tel:+390115225658">011&nbsp;522&nbsp;5658</a></li>
+          <li><a href="mailto:infodonazioni@cottolengo.org">infodonazioni@cottolengo.org</a></li>
+          <li><a class="footer__tutti" href="chi-siamo.html#recapiti">Tutti i contatti</a></li>
+        </ul>
+      </address>
+    </div>
+    <div class="footer__col">
+      <h3>Dona con bonifico</h3>
+      <ul class="footer__righe">
+        <li>Fondazione Cottolengo Solidale</li>
+        <li>Ente del Terzo Settore</li>
+        <li>IBAN: <strong class="footer__iban">IT42 W030 4801 00000000 0097137</strong></li>
+        <li>Cod. Fiscale: 97905980013</li>
+        <li>C/C postale n. 1072743170</li>
+      </ul>
+    </div>
+    <div class="footer__col">
+      <h3>Link utili</h3>
+      <ul>
+        <li><a href="https://assistenza.cottolengo.org/" target="_blank" rel="noopener noreferrer">Assistenza e cura delle fragilità</a></li>
+        <li><a href="https://www.ospedalecottolengo.it/" target="_blank" rel="noopener noreferrer">Ospedale Cottolengo</a></li>
+        <li><a href="https://scuolacottolengo.org/" target="_blank" rel="noopener noreferrer">Scuole Cottolengo</a></li>
+        <li><a href="https://suore.cottolengo.org/" target="_blank" rel="noopener noreferrer">Suore S.G.B. Cottolengo</a></li>
+        <li><a href="https://www.cottolengo.org/visite-alla-piccola-casa/" target="_blank" rel="noopener noreferrer">Visita il Cottolengo</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer__bottom">
+    <p>© Piccola Casa della Divina Provvidenza — Cottolengo · <a href="privacy.html">Privacy Policy</a> · <a href="cookie.html">Cookie Policy</a></p>
+  </div>
+</footer>
+
+<aside class="sticky-dona" id="sticky-dona" aria-label="Donazione rapida"><a href="https://dona.cottolengo.org/" target="_blank" rel="noopener" data-modulo="missioni" data-posizione="barra" class="btn btn--dona"><svg class="icon-heart" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" fill="currentColor"/></svg>Dona ora<span class="sr-only"> (si apre in una nuova scheda)</span></a></aside>
+
+<script src="js/lenis.min.js?v=200"></script>
+<script src="js/scroll-morbido.js?v=200"></script>
+<script src="js/nav.js?v=200"></script>
+</body>
+</html>

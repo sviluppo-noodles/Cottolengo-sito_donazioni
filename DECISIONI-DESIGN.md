@@ -2164,3 +2164,31 @@ Su richiesta di Fulvio è stato tolto l'elenco puntato sotto «Dove arriva il tu
 ## 165 — Menu: voce «FAQ» e «Dona ora» più piccolo
 
 Nel menu principale c'è una nuova voce, «FAQ», l'ultima a destra dopo «Aziende»: porta alla sezione «Domande frequenti» della home (`index.html#domande-frequenti`) e fa scorrere la pagina fino a lì; dalle altre pagine apre la home già posizionata sulle domande. Per fare posto, sul computer il pulsante «Dona ora» passa da 44 a 40 px di altezza, con meno spazio ai lati (da 28 a circa 17 px) e il cuore a 16 px; il testo resta a 16 px. Su telefono e tablet nulla cambia. Nella pagina di donazione (`dona.html`, header ridotto) il menu non c'è e la voce non c'è. Versione `?v=197`.
+
+## 166 — Sostenitori in una sola fila e «Dove va la tua donazione» compatta
+
+Richiesta di Fulvio: i loghi non vanno divisi per categoria e devono occupare meno spazio; anche «Dove va la tua donazione» era troppo grande.
+
+**Sostenitori.** Tolti i tre gruppi con le etichette (Istituzioni, Fondazioni ed enti erogatori, Reti e associazioni, decisione 33): gli undici loghi stanno in un'unica lista centrata, larga al massimo 1000 px, che va a capo da sola (su computer 6 + 5, su telefono 2-3 per riga). Loghi più piccoli (altezza da 28 a 64 px invece di 40-80) e meno spazio sopra e sotto. Altezza della sezione: da circa 700 a 280 px su computer, da 935 a 465 su telefono. Resta il titolo «Con il sostegno e la collaborazione di». La lista ha come nome accessibile il titolo.
+
+**Dove va la tua donazione.** Al posto della ciambella da 360 px c'è una barra orizzontale alta 24 px divisa in tre tratti proporzionali (84 / 10 / 6, stessi colori di prima) che si disegna da sinistra quando la sezione entra in vista; sotto, le tre voci in tre colonne (numero a 42 px, titolo, descrizione). Su telefono le voci sono una sotto l'altra con il numero a sinistra. Altezza: da circa 830 a 525 px su computer, da 1335 a 850 su telefono. Testi e dati invariati (i valori sono ancora indicativi, da sostituire con il bilancio sociale). Con «riduci movimento» la barra è già disegnata.
+
+**Compromesso.** Una barra si legge meno a colpo d'occhio di una ciambella, ma con soli tre valori e i numeri grandi sotto il confronto resta immediato. Se si preferisce la ciambella, più piccola, si può ripristinare.
+
+**Da togliere nel riordino del CSS:** regole `.donut`, `.where__layout`, `.where__brush`, `.partners__gruppo` e `.partners__etichetta`, ora inutilizzate. Versione `?v=198`.
+
+## 167 — Tre pagine di continente: Africa, America Latina, Asia
+
+Richiesta di Fulvio: creare tre pagine interne di Missioni internazionali, sul modello della pagina madre, con il modulo donazioni che porta a Myosotis, usando i testi del vecchio sito.
+
+**Pagine.** `missioni-africa.html`, `missioni-america-latina.html`, `missioni-asia.html`. Struttura identica alla pagina madre: copertina, blocco «Perché» (storia della presenza in quel continente), blocco «Cosa fa il tuo dono» (frase sul fondo + 2-6 esempi di progetti con titolo e due righe), link «Torna alle missioni internazionali», riquadro Dona a lato su computer e pulsante in fondo al testo su telefono e tablet (decisione 131).
+
+**Testi.** Riscritti con parole nostre dalle pagine del vecchio sito, non copiati. Presentati solo i progetti attivi: esclusi «Diritto alla salute», «Developing Kisarawe» e il dispensario di Cikkarasampalayam, che il vecchio sito dà per conclusi, e i più datati. Le cifre (studenti, bambini, ospiti) sono sottolineate col tratteggio (`.da-confermare`): vanno confermate con il Cottolengo. Resta valido «il dono va al continente, non al singolo progetto» (decisione 67); la formula è da confermare.
+
+**Foto.** Africa usa la copertina già presente. Asia e America Latina non hanno foto verificate: copertina a gradiente blu (`.project-cover--senza-foto`) finché non arrivano immagini.
+
+**Modulo Myosotis.** Pulsanti con `data-modulo` `missioni-africa`, `missioni-america-latina`, `missioni-asia` e indirizzo generico (DA AGGIORNARE): servono tre moduli dedicati, più quello `missioni` della pagina madre.
+
+**Pagina madre.** Resta un solo riquadro «Dona per le missioni» generico; non si aggiunge un modulo con tre scelte per continente: lo spezzettamento è già nei pulsanti verso le pagine e un secondo percorso di pagamento sdoppia i dati nella misurazione. Da verificare con Cristina.
+
+**Verificatore.** Tolta la tolleranza `PAGINE_PREVISTE` (ora le pagine esistono). Versione `?v=200`.

@@ -72,7 +72,7 @@ class Pagina(HTMLParser):
 
 
 # Pagine già collegate ma ancora da creare (decisione 163): togliere dall'elenco quando esistono.
-PAGINE_PREVISTE = {'missioni-africa.html', 'missioni-america-latina.html', 'missioni-asia.html'}
+PAGINE_PREVISTE = set()
 
 def blocco(html, tag, pagina):
     """Header o footer normalizzato: senza commenti, spazi e differenze volute.
