@@ -22,9 +22,11 @@
   /* link interni (#dona, #contatti…): scorrimento morbido, con lo stesso scarto sotto il menu fisso di prima */
   document.addEventListener('click', function (e) {
     if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
-    var a = e.target.closest && e.target.closest('a[href^="#"]');
-    if (!a) return;
-    var id = a.getAttribute('href').slice(1);
+    var a = e.target.closest && e.target.closest('a[href*="#"]');
+    if (!a || (a.target && a.target !== '_self')) return;
+    /* vale anche per i link «index.html#sezione» cliccati dalla stessa pagina (es. FAQ nel menu della home) */
+    if (a.origin !== location.origin || a.pathname.replace(/index\.html$/, '') !== location.pathname.replace(/index\.html$/, '') || a.search !== location.search) return;
+    var id = a.hash.slice(1);
     if (!id) return;
     var el = document.getElementById(decodeURIComponent(id));
     if (!el) return;

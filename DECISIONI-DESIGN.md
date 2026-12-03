@@ -2262,3 +2262,7 @@ Richiesta di Fulvio: in «Come aiutarci» la voce «Donazione libera» ha una pa
 - **Testo dei link:** i link con testo generico hanno ora un contesto per chi usa lo screen reader (testo `sr-only`, il pulsante resta identico e su una riga): «Scopri e dona» + «per la cura / l'accoglienza / l'educazione / le missioni internazionali»; «Tutti i contatti» + «del Cottolengo»; «Dona ora» in memoria + «in memoria». I 43 link senza testo visibile avevano già un nome (aria-label o testo nascosto).
 - **Errore corretto:** la barra «Dona ora» di `donazione-libera.html` puntava al modulo «in memoria»; ora porta a `dona.cottolengo.org` con `data-modulo="donazione-libera"`.
 - **Aperto:** i tre «Scarica PDF» di Chi siamo hanno ancora `href="#"` (file da fornire); i PDF vecchi non collegati si eliminano su conferma.
+
+## 175 — Scorrimento morbido anche per il «FAQ» del menu dalla home
+
+Il «FAQ» del menu è `index.html#domande-frequenti`: cliccato dalla home veniva trattato come un link normale e la pagina saltava di colpo (con lo scorrimento morbido attivo il salto nativo è istantaneo). Ora `js/scroll-morbido.js` intercetta anche i link con àncora che puntano alla pagina in cui ci si trova, quindi dalla home scorrono come `#chi-aiuti`. Dalle altre pagine il link apre la home già posizionata (come prima). Versione `?v=207`.
