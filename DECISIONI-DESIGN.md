@@ -2135,3 +2135,32 @@ Due blocchi distinti, quindi separazione generosa: sotto il pannello blu 3–4,5
 ## 159 — Ancora più spazio tra «Altri modi per esserci» e «Domande frequenti»
 
 Con la decisione 158 la fascia bianca sotto il pannello blu (3–4,5 rem) risultava troppo stretta rispetto allo spazio sopra il titolo delle domande. Ora sotto il pannello 4–7 rem (come `--s-sezione`), sopra il titolo 4,5–8 rem. Versione `?v=191`.
+
+
+## 160 — «Altri modi per esserci»: via i due sottotitoli, sei pulsanti insieme
+
+Su richiesta di Fulvio tolti i sottotitoli «Con un dono» e «Con il tuo tempo e la tua rete»: i sei pulsanti (Sostegno a distanza, 5×1000, Dona in memoria, Testamento solidale, Volontariato, Raccolta fondi) sono ora un solo elenco in due colonne (una colonna su telefono). L'elenco ha `aria-label="Altri modi per esserci"` per i lettori di schermo; gli `id` dei pulsanti (`modo-sostegno`, `modo-5x1000`, ecc.) restano uguali, quindi i link con àncora funzionano come prima. Rimosse le regole CSS `.modi__gruppi` e `.modi__gruppo-titolo`, non più usate. Perdita: le due etichette dicevano quali opzioni sono un dono e quali tempo e rete; ora il raggruppamento non è più visibile. Versione `?v=192`.
+
+
+## 161 — Chi siamo: «Chi aiutiamo» con le stesse foto della home
+
+Su richiesta di Fulvio le quattro schede di «Chi aiutiamo» in `chi-siamo.html` usano ora le stesse foto delle schede della home (Cura: infermiere e ospite a letto; Accoglienza: famiglie in giardino; Educazione: scuola nel cortile; Missioni: bambini con le suore), con i loro testi alternativi. Prima Chi siamo usava quattro foto diverse. Solo HTML, nessuna modifica a CSS o JS: `?v=` invariato. Le quattro vecchie foto (`*-mani-operatrice-anziano`, `*-tavola-pane`, `*-quaderno-mani`, `*-bambini-scuola`) non risultano più usate: da eliminare solo su conferma.
+
+
+## 162 — Volontariato senza riquadro «Parla con noi»; Missioni senza contenuti sotto le foto
+
+Volontariato: il riquadro «Parla con noi» è stato eliminato del tutto (la pagina resta a una colonna, come le altre senza riquadro laterale). Il telefono e l'email restano nel piè di pagina; il testo «Come iniziare» invita già a scrivere o chiamare.
+
+Missioni internazionali: tolti tutti i contenuti dopo le tre fotografie, cioè le tre cifre di esempio («00 €», ancora da confermare), la nota, i «tre passaggi» e il pulsante Dona di chiusura. Restano testo, foto e il riquadro Dona (a lato sul computer, sopra il testo su telefono e tablet). Versione `?v=194`.
+
+## 163 — Missioni internazionali: tre pulsanti per i continenti
+
+Sotto il testo «Dove arriva il tuo aiuto» ci sono tre pulsanti blu: Africa, America Latina, Asia. Stesso blu, bianco e dimensioni dei pulsanti «Altri modi per esserci» della home; sul computer stanno in riga, su telefono uno sotto l'altro (altezza minima 60 px, comoda al tocco). Portano a tre pagine ancora da creare (`missioni-africa.html`, `missioni-america-latina.html`, `missioni-asia.html`): finché non esistono il link dà la pagina 404. Il controllo del sito le tollera tramite l'elenco `PAGINE_PREVISTE` in `tools/verifica-sito.py`, da svuotare a pagine create. Versione `?v=195`.
+
+## 164 — Missioni internazionali: tolto l'elenco puntato sui continenti
+
+Su richiesta di Fulvio è stato tolto l'elenco puntato sotto «Dove arriva il tuo aiuto» (Africa, America Latina, Asia e la riga su medici, farmaci e strutture), perché i tre nomi sono già nei pulsanti. Restano il paragrafo e i tre pulsanti. I testi dell'elenco vanno ripresi nelle pagine dei continenti. Versione `?v=196`.
+
+## 165 — Menu: voce «FAQ» e «Dona ora» più piccolo
+
+Nel menu principale c'è una nuova voce, «FAQ», l'ultima a destra dopo «Aziende»: porta alla sezione «Domande frequenti» della home (`index.html#domande-frequenti`) e fa scorrere la pagina fino a lì; dalle altre pagine apre la home già posizionata sulle domande. Per fare posto, sul computer il pulsante «Dona ora» passa da 44 a 40 px di altezza, con meno spazio ai lati (da 28 a circa 17 px) e il cuore a 16 px; il testo resta a 16 px. Su telefono e tablet nulla cambia. Nella pagina di donazione (`dona.html`, header ridotto) il menu non c'è e la voce non c'è. Versione `?v=197`.

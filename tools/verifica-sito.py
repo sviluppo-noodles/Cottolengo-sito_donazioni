@@ -71,6 +71,9 @@ class Pagina(HTMLParser):
             self.risorse.append(a['href'])
 
 
+# Pagine già collegate ma ancora da creare (decisione 163): togliere dall'elenco quando esistono.
+PAGINE_PREVISTE = {'missioni-africa.html', 'missioni-america-latina.html', 'missioni-asia.html'}
+
 def blocco(html, tag, pagina):
     """Header o footer normalizzato: senza commenti, spazi e differenze volute.
 
@@ -140,6 +143,8 @@ def main():
             file, _, frammento = h.partition('#')
             file = file.split('?')[0]
             dest = file or p
+            if dest in PAGINE_PREVISTE:
+                continue
             if not os.path.exists(dest):
                 errori.append(f'{p}: link a pagina inesistente "{h}"')
                 continue
