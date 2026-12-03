@@ -2274,3 +2274,7 @@ Il pulsante era attaccato al testo sotto e «lo» restava solo a fine riga, con 
 ## 177 — «Hai dubbi?» fuori dal riquadro del modulo SEPA
 
 Su richiesta di Fulvio il testo «Hai dubbi? Scrivi a… o chiama lo…» non sta più nel riquadro grigio col pulsante: il riquadro contiene solo «Scarica il modulo SEPA», il testo segue come paragrafo a parte (`.aiuto-testo`). Versione `?v=209`.
+
+## 178 — Modulo SEPA: tolto il riquadro grigio
+
+Il riquadro conteneva solo il pulsante «Scarica il modulo SEPA» (dopo la 177): tolto. Ora pulsante e testo «Hai dubbi?» stanno direttamente sulla pagina, con lo stesso stacco dai tre passaggi. Il riquadro `.nota-riquadro` resta dove racchiude testo (es. «Vuoi portare dei vestiti?»). Versione `?v=210`.

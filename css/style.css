@@ -4236,3 +4236,5 @@ html.lenis { scroll-behavior: auto !important; }
 .non-spezzare { white-space: nowrap; }
 /* «Hai dubbi?»: testo a parte, sotto il riquadro del pulsante */
 .aiuto-testo { margin-top: var(--s-5); text-wrap: pretty; }
+/* Pulsante «Scarica il modulo SEPA» senza riquadro: stacco dai passaggi sopra */
+.cpm-passi + .modulo-scarica { margin-top: var(--s-7); }
