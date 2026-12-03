@@ -2266,3 +2266,7 @@ Richiesta di Fulvio: in «Come aiutarci» la voce «Donazione libera» ha una pa
 ## 175 — Scorrimento morbido anche per il «FAQ» del menu dalla home
 
 Il «FAQ» del menu è `index.html#domande-frequenti`: cliccato dalla home veniva trattato come un link normale e la pagina saltava di colpo (con lo scorrimento morbido attivo il salto nativo è istantaneo). Ora `js/scroll-morbido.js` intercetta anche i link con àncora che puntano alla pagina in cui ci si trova, quindi dalla home scorrono come `#chi-aiuti`. Dalle altre pagine il link apre la home già posizionata (come prima). Versione `?v=207`.
+
+## 176 — Riquadro «Scarica il modulo SEPA»: spazi e a capo
+
+Il pulsante era attaccato al testo sotto e «lo» restava solo a fine riga, con il telefono sulla riga dopo. Ora: 1,25 rem tra pulsante e testo, margine interno del riquadro più ampio (1,75 × 2 rem), «chiama lo 011 522 5610» legato (non si spezza) e righe con `text-wrap: pretty`. Vale per tutti i riquadri `.nota-riquadro` (anche «Vuoi portare dei vestiti?»). Versione `?v=208`.

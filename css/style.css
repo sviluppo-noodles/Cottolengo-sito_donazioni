@@ -4228,3 +4228,9 @@ html.lenis { scroll-behavior: auto !important; }
 @media (max-width: 40em) { .continenti__azione { min-height: 4rem; } }
 
 .btn:not(.btn--header), .dona-btn, .dona-link__btn, .cpm-slide__cta, .proj-card__cta, .continenti__azione { white-space: nowrap !important; }
+
+/* Riquadro nota con pulsante (Donazione libera): respiro tra pulsante e testo, niente parola sola a fine riga */
+.nota-riquadro { padding: 1.75rem 2rem; }
+.nota-riquadro p + p { margin-top: 1.25rem; }
+.nota-riquadro p { text-wrap: pretty; }
+.non-spezzare { white-space: nowrap; }
