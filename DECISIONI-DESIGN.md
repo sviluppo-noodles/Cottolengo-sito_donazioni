@@ -2270,3 +2270,7 @@ Il «FAQ» del menu è `index.html#domande-frequenti`: cliccato dalla home veniv
 ## 176 — Riquadro «Scarica il modulo SEPA»: spazi e a capo
 
 Il pulsante era attaccato al testo sotto e «lo» restava solo a fine riga, con il telefono sulla riga dopo. Ora: 1,25 rem tra pulsante e testo, margine interno del riquadro più ampio (1,75 × 2 rem), «chiama lo 011 522 5610» legato (non si spezza) e righe con `text-wrap: pretty`. Vale per tutti i riquadri `.nota-riquadro` (anche «Vuoi portare dei vestiti?»). Versione `?v=208`.
+
+## 177 — «Hai dubbi?» fuori dal riquadro del modulo SEPA
+
+Su richiesta di Fulvio il testo «Hai dubbi? Scrivi a… o chiama lo…» non sta più nel riquadro grigio col pulsante: il riquadro contiene solo «Scarica il modulo SEPA», il testo segue come paragrafo a parte (`.aiuto-testo`). Versione `?v=209`.

@@ -4234,3 +4234,5 @@ html.lenis { scroll-behavior: auto !important; }
 .nota-riquadro p + p { margin-top: 1.25rem; }
 .nota-riquadro p { text-wrap: pretty; }
 .non-spezzare { white-space: nowrap; }
+/* «Hai dubbi?»: testo a parte, sotto il riquadro del pulsante */
+.aiuto-testo { margin-top: var(--s-5); text-wrap: pretty; }
