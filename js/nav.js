@@ -338,3 +338,23 @@ document.querySelectorAll('.btn--copy[data-copy]').forEach(b => abilitaCopia(b, 
   }, { threshold: 0.05 });
   bersagli.forEach(el => oss.observe(el));
 })();
+
+/* Pulsanti: testo sempre su una riga (regola fissa, decisione 170). Se l'etichetta non sta nella larghezza,
+   il carattere si riduce a passi di 0,5 px (minimo 13 px) invece di andare a capo. */
+(function initAdattaPulsanti() {
+  const SEL = '.btn:not(.btn--header), .dona-btn, .dona-link__btn, .cpm-slide__cta, .proj-card__cta, .continenti__azione';
+  const adatta = () => {
+    document.querySelectorAll(SEL).forEach(b => {
+      b.style.fontSize = '';
+      if (!b.offsetParent) return;
+      let px = parseFloat(getComputedStyle(b).fontSize);
+      while (b.scrollWidth > b.clientWidth + 1 && px > 13) { px -= 0.5; b.style.fontSize = px + 'px'; }
+    });
+  };
+  let t;
+  const dopo = () => { clearTimeout(t); t = setTimeout(adatta, 80); };
+  window.addEventListener('resize', dopo);
+  window.addEventListener('load', adatta);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(adatta);
+  adatta();
+})();

@@ -49,8 +49,7 @@
 
   /* ---------- Colore: marca ---------- */
   --azzurro-logo: #009FE3;         /* azzurro del logo (stampa, marchio): solo riferimento */
-  --azzurro: #0097D8;              /* azzurro istituzionale per il web (decisione 31): ΔE 3,3 dal logo,
-                                      3,3:1 col bianco → a norma per titoli e pulsanti con testo grande */
+  --azzurro: #007CB2;              /* azzurro istituzionale per il web (decisione 172): appena più scuro del logo, 4,6:1 col bianco → a norma AA anche per il testo piccolo (menu) */
   --azzurro-scuro: #0075B0;        /* testo azzurro e fondi con testo bianco: 5,0:1 su bianco, 4,6:1 sull'azzurro chiarissimo */
   --blu-notte: #003B57;            /* titoli e struttura (11,9:1 su bianco) */
   --azzurro-chiaro: #C9ECFC;
@@ -1148,7 +1147,7 @@ fieldset { border: none; }
   margin-top: 1rem;
   font-size: 1rem;
   color: var(--grigio-testo);
-  text-align: center;
+  text-align: left;
 }
 
 /* ============ NUMERI ============ */
@@ -4227,3 +4226,5 @@ html.lenis { scroll-behavior: auto !important; }
 /* Decisione 169 (regola fissa): pulsanti della stessa fila = stessa altezza, testo su una sola riga. I tre pulsanti dei continenti: altezza fissa 64 px. */
 .project-article-content a.continenti__azione { height: 4rem; min-height: 4rem; white-space: nowrap; }
 @media (max-width: 40em) { .continenti__azione { min-height: 4rem; } }
+
+.btn:not(.btn--header), .dona-btn, .dona-link__btn, .cpm-slide__cta, .proj-card__cta, .continenti__azione { white-space: nowrap !important; }

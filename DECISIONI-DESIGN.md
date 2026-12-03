@@ -2216,3 +2216,49 @@ Applicata a Missioni internazionali (il problema: contenuto centrato, cuori sfal
 - **Dona:** «Dona · Africa», «Dona · America Latina», «Dona · Asia», 18 px (14 px sotto i 360 px, solo per far stare «America Latina» su una riga); cuore alla stessa x in tutti e tre.
 - **Pulsanti blu dei continenti:** «Africa», «America Latina», «Asia» (tolto «Scopri l'», troppo lungo per una riga nella colonna stretta), altezza fissa 64 px.
 - I tre pulsanti Dona portano ancora tutti a dona.cottolengo.org finché Myosotis non crea i moduli dedicati. Versione `?v=204`.
+
+## 170 — REGOLA FISSA (precisata): pulsanti uno accanto all'altro = stessa altezza; testo sempre su una riga
+
+Fulvio (30/10/2026): la regola dell'altezza vale **solo per i pulsanti affiancati o impilati nello stesso gruppo**, non per tutti i pulsanti del sito. Un primo tentativo di portare tutti i pulsanti a 56 px è stato annullato: restano le misure di prima (L 58, M 52, «Dona ora» del menu 40), come nella decisione 10.
+- **Pulsanti dello stesso gruppo (affiancati o impilati): stessa altezza** a ogni larghezza. Verificato: i tre «Dona» e i tre pulsanti blu dei continenti sono alti 64 px; le schede «Scopri e dona» hanno tutte la stessa altezza; i pulsanti della stessa fila partono alla stessa quota.
+- **Testo di ogni pulsante sempre su una riga** (`white-space: nowrap`); se l'etichetta non sta, il carattere si riduce a passi di 0,5 px (minimo 13 px), con `initAdattaPulsanti` in `js/nav.js`. Fino a 390 px resta a 18 px o più; a 320 px solo «Dona per l'America Latina» scende a 13,5 px.
+- Versione `?v=205`.
+
+## 171 — Informativa privacy donatori: versione 2.0 del 21/10/2026
+
+Fulvio ha inviato la nuova informativa donatori (102BIS, ver. 2.0 del 21-10-2026), che sostituisce la 1.0 del 15/09/2025 in `privacy.html`. Testo riportato senza modifiche; cambia solo l'impaginazione.
+- **Cambiamenti rispetto alla 1.0:** due titolari invece di tre (resta Piccola Casa della Divina Provvidenza, c'è Fondazione Cottolengo Solidale ETS, tolta Fondazione Cottolengo ONLUS: ora coincide con la casella della pagina Dona); categorie di dati con i pixel di tracciamento; finalità in tabella con base giuridica (donazione, obblighi fiscali con trasmissione all'Agenzia delle Entrate, marketing, difesa in giudizio); sezione sui pixel delle e-mail; conservazione di 10 anni per finalità fiscale e 24 mesi per il marketing; destinatari aggiornati.
+- **Tabella delle finalità:** su computer due colonne, su telefono una scheda per riga (stessa tabella della Cookie Policy).
+- **Da segnalare al Cottolengo (testo ufficiale non toccato):**
+  1. Nell'ultima riga della tabella («Accertare, esercitare o difendere un diritto in sede giudiziaria») la base giuridica è «Consenso (art. 6, par.1, lett. f)»: la lett. f) del GDPR è il legittimo interesse, non il consenso; per questa finalità di solito si usa il legittimo interesse.
+  2. Le finalità sono numerate «c)» ed «e)» ma mancano a) b) d): refuso di numerazione.
+  3. Il marketing è basato sul consenso: il modulo di donazione deve avere una casella o scelta separata, non obbligatoria e non preselezionata (già così nella pagina Dona: Sì/No).
+
+## 172 — Azzurro istituzionale appena più scuro: #007CB2 (30/10/2026)
+
+Fulvio, dopo il confronto con le linee guida sui testi accessibili: il bianco sull'azzurro del menu era a 3,3:1, sotto il 4,5:1 richiesto per il testo piccolo. Si scurisce appena tutto l'azzurro istituzionale invece di cambiare solo il menu.
+- **`--azzurro` da #0097D8 a #007CB2** (stessa tonalità, solo più scuro): bianco su azzurro **4,6:1**, a norma AA per il testo normale. Vale per menu, fasce, testata dei riquadri Dona, pulsanti secondari, filetti e colore del browser sul telefono (`theme-color`). Il menu ora è a norma anche in carattere normale a 16 px: l'eccezione delle decisioni 31 e 145 non serve più.
+- Resta quasi uguale all'«azzurro scuro» del testo (#0075B0, 5,0:1): i due colori sono molto vicini; da unificare nel riordino del CSS.
+- Il logo (#009FE3) non cambia.
+- **Riquadro Dona:** la nota fiscale sotto il pulsante passa da centrata a allineata a sinistra, come il resto del testo.
+- Versione `?v=206`.
+
+## 173 — Pagina «Donazione libera» con il modulo per la donazione continua (SEPA) (30/10/2026)
+
+Richiesta di Fulvio: in «Come aiutarci» la voce «Donazione libera» ha una pagina che spiega come viene usata la donazione libera e include il modulo di donazione continua (SEPA). Scelte: modulo come **PDF da scaricare con istruzioni** (nessun dato passa dal sito); la voce del menu apre la nuova pagina.
+- **Pagina** `donazione-libera.html`, stesso modello delle pagine di progetto: copertina (fisioterapista con paziente, foto già nel sito), testo, riquadro «Donazione libera» con «Dona ora» verso `dona.html` (anche in fondo al testo su telefono e tablet).
+- **Contenuti:** che cos'è la donazione libera (non si sceglie il progetto, il Cottolengo la destina dove c'è più bisogno); come viene usata (le quattro aree, con rimando a «Dove va la tua donazione» e a Chi siamo); donazione continua con addebito SEPA (importi 10, 20, 50 € o libero; frequenza mensile, ogni 3 mesi, annuale; revocabile in ogni momento); tre passaggi (scarica, compila e firma, invia). Testi basati su quelli già nel sito e sul modulo ricevuto: nessuna cifra o promessa nuova.
+- **Modulo:** `assets/docs/modulo-donazione-continua-SEPA.pdf` (27 KB, compilabile), pulsante «Scarica il modulo SEPA».
+- **Menu «Come aiutarci»** in tutte le pagine: «Donazione libera» porta a `donazione-libera.html` (prima `dona.html`), con descrizione «Come usiamo la donazione libera, e come donare ogni mese con addebito SEPA.».
+- **Da segnalare al Cottolengo:**
+  1. L'indirizzo per inviare il modulo è `donazioni@cottolengosolidale.org`, diverso da `infodonazioni@cottolengo.org` usato nel resto del sito: confermare quale vale.
+  2. Il modulo si invia per e-mail con IBAN e firma: è un canale poco protetto per dati bancari. Meglio, appena possibile, un modulo su Myosotis o un invio sicuro.
+  3. «Codice mandato = codice fiscale del donatore»: spiegato nella pagina; il modulo non chiede la ricevuta fiscale né il consenso privacy: da verificare con l'ufficio privacy.
+- I PDF `informativa-privacy-donatori-cottolengo-2025.pdf` e `cookie-policy-cottolengo-2023.pdf` in `assets/docs` non sono più collegati: da eliminare su conferma.
+
+## 174 — Segnalazioni dello scanner: lingua e testo dei link (30/10/2026)
+
+- **Lingua:** tutte le pagine HTML hanno già `<html lang="it">`. La segnalazione riguardava i PDF, che non dichiaravano la lingua: ora tutti e tre i PDF in `assets/docs` hanno `/Lang it-IT` e titolo visualizzato (il modulo SEPA resta compilabile, 14 campi). Restano non marcati (non "tagged"): è un limite dei file originali, da rifare dal programma di impaginazione con PDF accessibile.
+- **Testo dei link:** i link con testo generico hanno ora un contesto per chi usa lo screen reader (testo `sr-only`, il pulsante resta identico e su una riga): «Scopri e dona» + «per la cura / l'accoglienza / l'educazione / le missioni internazionali»; «Tutti i contatti» + «del Cottolengo»; «Dona ora» in memoria + «in memoria». I 43 link senza testo visibile avevano già un nome (aria-label o testo nascosto).
+- **Errore corretto:** la barra «Dona ora» di `donazione-libera.html` puntava al modulo «in memoria»; ora porta a `dona.cottolengo.org` con `data-modulo="donazione-libera"`.
+- **Aperto:** i tre «Scarica PDF» di Chi siamo hanno ancora `href="#"` (file da fornire); i PDF vecchi non collegati si eliminano su conferma.
