@@ -2203,3 +2203,16 @@ Non è confermato che Myosotis abbia un modulo generico «missioni»: un pulsant
 - **Nessun Dona in fondo al testo** (resta la scelta della decisione 162).
 - **Chi non ha preferenze** usa il «Dona ora» del menu (donazione libera).
 - Versione `?v=202`. Corretto anche un difetto già online dalla decisione 163: su telefono i tre pulsanti blu restavano in tre colonne (la regola a colonna singola era scavalcata); ora stanno uno sotto l'altro.
+
+## 169 — REGOLA FISSA: pulsanti alla stessa altezza, testo su una riga, cuori allineati
+
+Fulvio (30/10/2026): **non derogare mai da questa regola, a meno che non lo dica lui.**
+- **Pulsanti della stessa fila o dello stesso gruppo: stessa altezza** (altezza fissa, non minima), anche a 320 px.
+- **Testo di ogni pulsante su una sola riga** (`white-space: nowrap`): si accorcia l'etichetta, non si va a capo.
+- **Cuore dei «Dona» sempre nella stessa colonna a sinistra, testo allineato a sinistra** quando più pulsanti sono impilati.
+- Prima di consegnare, misurare altezze e posizioni a 1440, 1024, 768, 390 e 320 px.
+
+Applicata a Missioni internazionali (il problema: contenuto centrato, cuori sfalsati da 948 a 988 px, «America Latina» a capo, pulsanti blu alti 64, 72 e 95 px):
+- **Dona:** «Dona · Africa», «Dona · America Latina», «Dona · Asia», 18 px (14 px sotto i 360 px, solo per far stare «America Latina» su una riga); cuore alla stessa x in tutti e tre.
+- **Pulsanti blu dei continenti:** «Africa», «America Latina», «Asia» (tolto «Scopri l'», troppo lungo per una riga nella colonna stretta), altezza fissa 64 px.
+- I tre pulsanti Dona portano ancora tutti a dona.cottolengo.org finché Myosotis non crea i moduli dedicati. Versione `?v=204`.
